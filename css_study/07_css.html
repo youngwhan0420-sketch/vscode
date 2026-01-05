@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #container {
+        width: 1000px;
+        height: 1000px;
+        background-color: aqua;
+      }
+      #input_container {
+        width: 1000px;
+        height: 100px;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .inline_box {
+        width: 800px;
+        height: 80px;
+        background-color: chartreuse;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .inline_box > input {
+        width: 700px;
+        height: 70px;
+      }
+      #list_container {
+        width: 1000px;
+        height: 100px;
+        background-color: blue;
+      }
+      #main_container {
+        width: 1000px;
+        height: 800px;
+        background-color: brown;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div id="input_container">
+        <div class="inline_box">
+          <input type="text" />
+        </div>
+      </div>
+      <div id="list_container"></div>
+      <div id="main_container"></div>
+    </div>
+  </body>
+</html>

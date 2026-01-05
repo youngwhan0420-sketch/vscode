@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>자식 선택자</title>
+    <style>
+      #container {
+        /* 테두리 만들기, 테두리 두께, 실선, 색상 */
+        border: 1px solid black;
+        /* 테두리와 안쪽 여백 20px 차이 낸다. */
+        padding: 20px;
+        /* 5px 10px 위 아래 5px, 왼쪽/오른쪽 10px이 적용된다. 
+                5px 10px 20px 40px는 위, 오른쪽, 아래, 왼쪽 순이다. */
+        border-radius: 15px;
+        /* 박스 모서리를 둥글게 깎는다. */
+      }
+      #container > p > span {
+        color: blue;
+      }
+      /* container안에 p중 두번째p적용이 아니라 두번 째 요소가 p 이면 선택 */
+      #container > p:nth-child(2) {
+        border: 1px solid black;
+      }
+
+      #container > p:nth-child(3),
+      #container > p:nth-child(4) {
+        /* 글자에 밑줄 적용  */
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <p>자식 선택자</p>
+    <div id="container">
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        <span>Nihil commodi, sequi non odit,</span> obcaecati similique officia
+        culpa fugit libero magnam eligendi harum veniam, a porro dolor optio
+        distinctio. Modi, debitis.
+      </p>
+      <p>
+        Lorem ipsum dolor,<span> Vel doloribus voluptatem </span>nesciunt fuga
+        unde quaerat delectus deleniti aliquam sunt natus, fugit illum mollitia
+        tempora, maxime tempore non facilis. Aliquam, alias!
+      </p>
+      <p>
+        <span>
+          ipsum dolor sit amet, consectetur adipisicing elit. Dicta dolorem sed
+          quas. Fugiat culpa ipsum consequatur eaque nobis quos necessitatibus
+          beatae nihil</span
+        >
+        dolores nisi corrupti inventore, doloremque ducimus magni harum.
+      </p>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Doloribus vel
+        dolores dolore sequi eos neque dignissimos incidunt doloremque autem
+        voluptate. Dolores ea quo quam sint nemo, fugit cupiditate iste saepe?
+      </p>
+    </div>
+  </body>
+</html>

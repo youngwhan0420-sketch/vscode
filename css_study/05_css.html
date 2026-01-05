@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #container {
+        width: 900px;
+        height: 300px;
+        background-color: burlywood;
+        /* 박스들의 부모인 container에 flex를 주면 container의 직계자식들이 가로정렬이 들어간다.*/
+        display: flex;
+
+        /* flex-direction: column;로 두면 justify-content, align-items의 가로,세로 축이 교차가 되어 반대가 되서
+                    기본값인 justify-content => 가로정렬, align-items => 세로정렬에서 반대가 된다..*/
+
+        /* 
+                justify-content: space-between;
+                 space-between은 양쪽을 양끝에 붙인다.. 
+
+                justify-content: space-around;
+                 space-around를하면 간격을 두고 정렬된다. */
+
+        /* 기본값은 위아래의 중앙정렬 */
+        align-items: center;
+      }
+
+      .box {
+        width: 280px;
+        height: 280px;
+        background-color: brown;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div id="#box1" class="box"></div>
+      <div id="#box2" class="box"></div>
+      <div id="#box3" class="box"></div>
+    </div>
+  </body>
+</html>

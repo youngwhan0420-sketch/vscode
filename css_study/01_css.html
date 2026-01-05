@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS방식</title>
+    <!-- CSS의 우선순위 1. 인라인  2. 내부, 3. 외부   -->
+
+    <!-- 외부 스타일 시트 연결 -->
+    <link rel="stylesheet" href="01_css.css" />
+
+    <!-- 내부 스타일은 선택자(p)가 필요 -->
+    <style></style>
+  </head>
+  <body>
+    <h1>인라인 스타일 방식</h1>
+    <p
+      style="
+        color: blue;
+        font-weight: 700;
+        border: 1px solid red;
+        border-radius: 50px;
+        padding: 20px;
+      "
+    >
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum esse,
+      commodi possimus error sint molestias sed nulla quibusdam voluptatem ipsa
+      adipisci incidunt voluptates ea ratione, reiciendis velit officiis
+      necessitatibus sit.
+    </p>
+
+    <h1>내부 스타일 시트 방식</h1>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis,
+      excepturi. Voluptate dolorum tenetur quaerat amet expedita. Ullam
+      voluptatem ratione eligendi? Architecto, expedita quibusdam? Harum
+      corporis tempore culpa asperiores ea tenetur!
+    </p>
+
+    <h1>외부 스타일 시트 방식</h1>
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Placeat
+      assumenda aperiam laborum sapiente incidunt repellat aspernatur possimus
+      impedit voluptatum. Omnis corrupti impedit quasi? Id vero alias nobis
+      sapiente culpa adipisci.
+    </p>
+    <h1></h1>
+  </body>
+</html>

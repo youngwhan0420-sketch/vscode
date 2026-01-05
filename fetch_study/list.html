@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>게시물 목록</title>
+    <!-- 외부 css파일을 HTML문서에 연결해서 디자인을 적용하는 코드 -->
+    <link rel="stylesheet" href="list_style.css" />
+    <!-- link는 HTML에 외부파일을 연결하겠다. -->
+    <!-- href는 실제 파일 위치 -->
+  </head>
+  <body>
+    <div id="container">
+      <div id="navigation_bar">
+        <div id="navigation">네비게이션</div>
+      </div>
+      <div id="main_container">
+        <div id="title_box">
+          <div>이것은 게시판입니다.</div>
+          <div>우리들의 일상을 공유해 보아요.</div>
+        </div>
+        <div id="list_container">
+          <div>총 <span id="count_span">0</span>건의 게시물이 있습니다.</div>
+          <table id="head_table">
+            <thead>
+              <tr>
+                <th>번호</th>
+                <th>제목</th>
+                <th>유저ID</th>
+              </tr>
+            </thead>
+          </table>
+          <div id="body_container">
+            <table>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="container">
+      <div id="navigation_bar">
+        <div id="navigation">네비게이션</div>
+      </div>
+      <div id="main_container">
+        <button id="back_btn">&lt; 돌아가기</button>
+        <div id="title_box">
+          <div>
+            <div id="post_id_div"></div>
+            <div id="user_id_div"></div>
+          </div>
+          <div id="post_title"></div>
+        </div>
+        <div id="line"></div>
+        <div id="content_box"></div>
+      </div>
+    </div>
+    <script src="list.js"></script>
+  </body>
+</html>
